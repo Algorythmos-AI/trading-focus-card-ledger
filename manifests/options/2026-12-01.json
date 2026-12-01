@@ -1,0 +1,4 @@
+{"2026-12-01-TSLA-call": {"expiry": "20261202", "chain": {"417.5": {"name": "TSLA_417.5C", "description": "TSLA DEC 02 '26 417.5 Call"}}},
+ "2026-12-01-QQQ-call": {"expiry": "20261201", "chain": {"662": {"name": "QQQ_662C", "description": "QQQ DEC 01 '26 662 Call"}}},
+ "2026-12-01-META-call": {"expiry": "20261202", "chain": {"637.5": {"name": "META_637.5C", "description": "META DEC 02 '26 637.5 Call"}}},
+ "2026-12-01-SPY-call": {"expiry": "20261201", "chain": {"738": {"name": "SPY_738C", "description": "SPY DEC 01 '26 738 Call"}}}}
