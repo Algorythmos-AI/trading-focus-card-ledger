@@ -1,0 +1,4 @@
+{"2026-12-03-TSLA-call": {"expiry": "20261204", "chain": {"430": {"name": "TSLA_430C", "description": "TSLA DEC 04 '26 430 Call"}}},
+ "2026-12-03-QQQ-call": {"expiry": "20261203", "chain": {"670": {"name": "QQQ_670C", "description": "QQQ DEC 03 '26 670 Call"}}},
+ "2026-12-03-AMZN-put": {"expiry": "20261204", "chain": {"257.5": {"name": "AMZN_257.5P", "description": "AMZN DEC 04 '26 257.5 Put"}}},
+ "2026-12-03-SPY-put": {"expiry": "20261203", "chain": {"736": {"name": "SPY_736P", "description": "SPY DEC 03 '26 736 Put"}}}}
