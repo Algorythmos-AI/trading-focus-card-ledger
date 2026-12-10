@@ -1,0 +1,4 @@
+{"2026-12-10-META-call": {"expiry": "20261211", "chain": {"657.5": {"name": "META_657.5C", "description": "META DEC 11 '26 657.5 Call"}}},
+ "2026-12-10-AVGO-call": {"expiry": "20261211", "chain": {"330": {"name": "AVGO_330C", "description": "AVGO DEC 11 '26 330 Call"}}},
+ "2026-12-10-MSFT-put": {"expiry": "20261211", "chain": {"452.5": {"name": "MSFT_452.5P", "description": "MSFT DEC 11 '26 452.5 Put"}}},
+ "2026-12-10-SPY-put": {"expiry": "20261210", "chain": {"714": {"name": "SPY_714P", "description": "SPY DEC 10 '26 714 Put"}}}}
