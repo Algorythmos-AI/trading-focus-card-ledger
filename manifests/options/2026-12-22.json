@@ -1,0 +1,6 @@
+{
+ "2026-12-22-GOOGL-put": {"expiry":"20261223","chain":{"287.5":{"name":"GOOGL_287.5P","description":"GOOGL DEC 23 '26 287.5 Put"}}},
+ "2026-12-22-PLTR-put": {"expiry":"20261224","chain":{"205":{"name":"PLTR_205P","description":"PLTR DEC 24 '26 205 Put"}}},
+ "2026-12-22-MSFT-call": {"expiry":"20261223","chain":{"462.5":{"name":"MSFT_462.5C","description":"MSFT DEC 23 '26 462.5 Call"}}},
+ "2026-12-22-SPY-put": {"expiry":"20261222","chain":{"728":{"name":"SPY_728P","description":"SPY DEC 22 '26 728 Put"}}}
+}
