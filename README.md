@@ -18,66 +18,66 @@ R is measured on the stock, from entry to stop, before option costs. Each rate s
 The headline tables use only cards that were really published (from 19 Oct). The rebuilt history (4 Mar – 16 Oct; 2-minute bars from 4 May) sits in its own tables, split by bar size; how it was rebuilt and how far to trust it is in [docs/backfill.md](docs/backfill.md).
 
 <!-- scorecard:start -->
-Last scored session: **2026-12-22** · 45 sessions of published cards · 158 sessions of rebuilt history.
+Last scored session: **2026-12-23** · 46 sessions of published cards · 158 sessions of rebuilt history.
 
 ### Published cards
 
 | Measure | Result |
 | --- | --- |
-| Setups published | 359 |
-| Triggered | 50% (178/359; 95% 44–55%) |
-| Filled after the retest | 54% (96/178; 95% 47–61%) |
-| Hit T1 before the stop | 49% (47/96; 95% 39–59%) |
-| Stopped | 47% (45/96; 95% 37–57%) |
-| Reached T2 | 6% (6/96; 95% 3–13%) |
-| Average R, card exits | +0.37R |
-| Average R, 5-minute rule | +0.35R |
-| Average R, hold for T2 | +0.69R |
-| Total R (card / 5-min / T2) | +35.92R / +33.34R / +65.83R |
-| Option P&L, 1 contract (card / 5-min / T2) | -$974 / -$907 / +$639 over 79 trades |
-| Average best / worst move | +1.55R / -0.96R |
-| Median minutes to T1 | 22 |
-| Bias read right | 45% (80/178; 95% 38–52%) |
+| Setups published | 367 |
+| Triggered | 49% (181/367; 95% 44–54%) |
+| Filled after the retest | 54% (98/181; 95% 47–61%) |
+| Hit T1 before the stop | 49% (48/98; 95% 39–59%) |
+| Stopped | 46% (45/98; 95% 36–56%) |
+| Reached T2 | 6% (6/98; 95% 3–13%) |
+| Average R, card exits | +0.39R |
+| Average R, 5-minute rule | +0.37R |
+| Average R, hold for T2 | +0.70R |
+| Total R (card / 5-min / T2) | +38.60R / +36.02R / +68.58R |
+| Option P&L, 1 contract (card / 5-min / T2) | -$370 / -$303 / +$1,278 over 81 trades |
+| Average best / worst move | +1.55R / -0.95R |
+| Median minutes to T1 | 23 |
+| Bias read right | 45% (82/182; 95% 38–52%) |
 
 ### Last 20 published sessions
 
 | Measure | Result |
 | --- | --- |
 | Setups published | 160 |
-| Triggered | 47% (75/160; 95% 39–55%) |
-| Filled after the retest | 59% (44/75; 95% 47–69%) |
+| Triggered | 46% (74/160; 95% 39–54%) |
+| Filled after the retest | 60% (44/74; 95% 48–70%) |
 | Hit T1 before the stop | 41% (18/44; 95% 28–56%) |
-| Stopped | 52% (23/44; 95% 38–66%) |
+| Stopped | 50% (22/44; 95% 36–64%) |
 | Reached T2 | 4% (2/44; 95% 1–15%) |
-| Average R, card exits | +0.17R |
-| Average R, 5-minute rule | +0.22R |
-| Average R, hold for T2 | +0.43R |
-| Total R (card / 5-min / T2) | +7.66R / +9.72R / +19.16R |
-| Option P&L, 1 contract (card / 5-min / T2) | -$656 / -$730 / -$180 over 44 trades |
-| Average best / worst move | +1.45R / -0.93R |
-| Median minutes to T1 | 34 |
-| Bias read right | 51% (41/80; 95% 40–62%) |
+| Average R, card exits | +0.22R |
+| Average R, 5-minute rule | +0.26R |
+| Average R, hold for T2 | +0.55R |
+| Total R (card / 5-min / T2) | +9.55R / +11.61R / +24.17R |
+| Option P&L, 1 contract (card / 5-min / T2) | -$102 / -$176 / +$699 over 44 trades |
+| Average best / worst move | +1.44R / -0.91R |
+| Median minutes to T1 | 37 |
+| Bias read right | 52% (42/80; 95% 42–63%) |
 
 ### Rebuilt history, by bar size
 
 Cards re-picked from saved data with the card's own code (`tools/rebuild_cards.py`). Coarse bars miss many retest fills, so read fill and R numbers here as rough; the bias, trigger and day-range facts hold on any bar size. `reports/tier_check.json` measures the gap.
 
-| Measure | Published cards (19 Oct – 22 Dec) | Rebuilt, 2-min bars (4 May – 16 Oct) | Rebuilt, 60-min bars (4 Mar – 1 May) |
+| Measure | Published cards (19 Oct – 23 Dec) | Rebuilt, 2-min bars (4 May – 16 Oct) | Rebuilt, 60-min bars (4 Mar – 1 May) |
 | --- | --- | --- | --- |
-| Setups published | 359 | 925 | 331 |
-| Triggered | 50% (178/359; 95% 44–55%) | 51% (473/925; 95% 48–54%) | 44% (146/331; 95% 39–50%) |
-| Filled after the retest | 54% (96/178; 95% 47–61%) | 56% (267/473; 95% 52–61%) | 25% (37/146; 95% 19–33%) |
-| Hit T1 before the stop | 49% (47/96; 95% 39–59%) | 43% (115/267; 95% 37–49%) | 65% (24/37; 95% 49–78%) |
-| Stopped | 47% (45/96; 95% 37–57%) | 51% (135/267; 95% 45–56%) | 14% (5/37; 95% 6–28%) |
-| Reached T2 | 6% (6/96; 95% 3–13%) | 5% (14/267; 95% 3–9%) | 0% (0/37; 95% 0–9%) |
-| Average R, card exits | +0.37R | +0.25R | +1.21R |
-| Average R, 5-minute rule | +0.35R | +0.22R | – |
-| Average R, hold for T2 | +0.69R | +0.18R | +0.54R |
-| Total R (card / 5-min / T2) | +35.92R / +33.34R / +65.83R | +66.60R / +58.74R / +47.80R | +44.67R / – / +20.08R |
-| Option P&L, 1 contract (card / 5-min / T2) | -$974 / -$907 / +$639 over 79 trades | – / – / – over 0 trades | – / – / – over 0 trades |
-| Average best / worst move | +1.55R / -0.96R | +1.51R / -0.96R | +2.31R / -0.91R |
-| Median minutes to T1 | 22 | 18 | – |
-| Bias read right | 45% (80/178; 95% 38–52%) | 40% (181/454; 95% 36–44%) | 40% (65/161; 95% 33–48%) |
+| Setups published | 367 | 925 | 331 |
+| Triggered | 49% (181/367; 95% 44–54%) | 51% (473/925; 95% 48–54%) | 44% (146/331; 95% 39–50%) |
+| Filled after the retest | 54% (98/181; 95% 47–61%) | 56% (267/473; 95% 52–61%) | 25% (37/146; 95% 19–33%) |
+| Hit T1 before the stop | 49% (48/98; 95% 39–59%) | 43% (115/267; 95% 37–49%) | 65% (24/37; 95% 49–78%) |
+| Stopped | 46% (45/98; 95% 36–56%) | 51% (135/267; 95% 45–56%) | 14% (5/37; 95% 6–28%) |
+| Reached T2 | 6% (6/98; 95% 3–13%) | 5% (14/267; 95% 3–9%) | 0% (0/37; 95% 0–9%) |
+| Average R, card exits | +0.39R | +0.25R | +1.21R |
+| Average R, 5-minute rule | +0.37R | +0.22R | – |
+| Average R, hold for T2 | +0.70R | +0.18R | +0.54R |
+| Total R (card / 5-min / T2) | +38.60R / +36.02R / +68.58R | +66.60R / +58.74R / +47.80R | +44.67R / – / +20.08R |
+| Option P&L, 1 contract (card / 5-min / T2) | -$370 / -$303 / +$1,278 over 81 trades | – / – / – over 0 trades | – / – / – over 0 trades |
+| Average best / worst move | +1.55R / -0.95R | +1.51R / -0.96R | +2.31R / -0.91R |
+| Median minutes to T1 | 23 | 18 | – |
+| Bias read right | 45% (82/182; 95% 38–52%) | 40% (181/454; 95% 36–44%) | 40% (65/161; 95% 33–48%) |
 
 Card score vs R (information coefficient), rebuilt history: 0.051; rank vs R: 0.044.
 
@@ -114,18 +114,18 @@ Card score vs R (information coefficient), rebuilt history: 0.051; rank vs R: 0.
 | <0.5 ATR | 983 | 40% (243/611; 95% 36–44%) | 57% (557/983; 95% 54–60%) | 45% (122/271; 95% 39–51%) | +0.35R |
 | >1 ATR | 47 | 55% (21/38; 95% 40–70%) | 6% (3/47; 95% 2–17%) | 0% (0/1; 95% 0–79%) | -1.32R |
 
-### 2026-12-22
+### 2026-12-23
 
 | Setup | Level → entry / stop / T1 / T2 | Result | R card | R 5-min | Option $ |
 | --- | --- | --- | --- | --- | --- |
-| GOOGL call (#1, support) | 296.26 → 296.35 / 295.36 / 298.33 / 304.97 | no trigger | – | – | – |
-| GOOGL put (#1, support) | 288.49 → 288.4 / 289.39 / 286.42 / 283.27 | stopped | -1.09R | -0.04R | -$48 |
-| PLTR call (#2, support) | 210.88 → 210.96 / 210.08 / 212.72 / None | no trigger | – | – | – |
-| PLTR put (#2, support) | 205.97 → 205.89 / 206.77 / 204.13 / 195.95 | target1 | +2.00R | +2.00R | +$52 |
-| MSFT call (#3, support) | 461.27 → 461.42 / 459.77 / 464.72 / 477.39 | stopped | -1.15R | -1.15R | -$76 |
-| MSFT put (#3, support) | 453.76 → 453.61 / 455.26 / 450.31 / 418.67 | no trigger | – | – | – |
-| SPY call (#4, breakout) | 733.44 → 733.56 / 732.24 / 736.2 / 741.06 | no trigger | – | – | – |
-| SPY put (#4, breakout) | 728.36 → 728.24 / 729.56 / 725.6 / 720.17 | target1 | +2.00R | -0.21R | +$136 |
+| AMD call (#1, breakout) | 479.57 → 479.9 / 476.26 / 487.18 / 514.3 | target1 | +2.00R | +2.00R | +$610 |
+| AMD put (#1, breakout) | 463.01 → 462.68 / 466.32 / 455.4 / 446.35 | no trigger | – | – | – |
+| META call (#2, breakout) | 735.84 → 736.1 / 733.28 / 741.74 / 779.82 | no trigger | – | – | – |
+| META put (#2, breakout) | 721.45 → 721.19 / 724.01 / 715.55 / 657.19 | no trigger | – | – | – |
+| NVDA call (#3, support) | 136.45 → 136.53 / 135.68 / 138.23 / 141.72 | failed before retest | – | – | – |
+| NVDA put (#3, support) | 133.89 → 133.81 / 134.66 / 132.11 / 124.51 | no trigger | – | – | – |
+| SPY call (#4, support) | 733.45 → 733.57 / 732.23 / 736.25 / 740.07 | session close | +0.68R | +0.68R | -$6 |
+| SPY put (#4, support) | 724.56 → 724.44 / 725.78 / 721.76 / 715.65 | no trigger | – | – | – |
 
 <!-- scorecard:end -->
 
