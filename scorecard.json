@@ -4,12 +4,12 @@
   "avg_mfe_r": 1.59,
   "bias_hit_rate": {
    "ci95": [
-    0.378,
-    0.446
+    0.38,
+    0.448
    ],
-   "k": 328,
-   "n": 797,
-   "rate": 0.412
+   "k": 331,
+   "n": 801,
+   "rate": 0.413
   },
   "card_expectancy_r": 0.373,
   "card_option_trades": 81,
@@ -18,12 +18,12 @@
   "card_total_r": 149.87,
   "fill_rate_of_triggered": {
    "ci95": [
-    0.468,
-    0.537
+    0.467,
+    0.536
    ],
    "k": 402,
-   "n": 800,
-   "rate": 0.502
+   "n": 802,
+   "rate": 0.501
   },
   "filled": 402,
   "five_min_expectancy_r": 0.26,
@@ -37,7 +37,7 @@
   "hold_t2_profit_factor": 1.44,
   "hold_t2_total_r": 136.46,
   "median_minutes_to_t1": 20,
-  "setups": 1623,
+  "setups": 1631,
   "stop_rate": {
    "ci95": [
     0.412,
@@ -58,14 +58,14 @@
   },
   "trigger_rate": {
    "ci95": [
-    0.469,
-    0.517
+    0.468,
+    0.516
    ],
-   "k": 800,
-   "n": 1623,
-   "rate": 0.493
+   "k": 802,
+   "n": 1631,
+   "rate": 0.492
   },
-  "triggered": 800,
+  "triggered": 802,
   "win_rate_t1_before_stop": {
    "ci95": [
     0.417,
@@ -76,7 +76,7 @@
    "rate": 0.465
   }
  },
- "as_of_session": "2026-12-23",
+ "as_of_session": "2026-12-24",
  "by": {
   "backfilled": {
    "False": {
@@ -84,12 +84,12 @@
     "avg_mfe_r": 1.53,
     "bias_hit_rate": {
      "ci95": [
-      0.367,
-      0.526
+      0.376,
+      0.533
      ],
-     "k": 65,
-     "n": 146,
-     "rate": 0.445
+     "k": 68,
+     "n": 150,
+     "rate": 0.453
     },
     "card_expectancy_r": 0.353,
     "card_option_trades": 73,
@@ -98,12 +98,12 @@
     "card_total_r": 26.13,
     "fill_rate_of_triggered": {
      "ci95": [
-      0.443,
-      0.605
+      0.436,
+      0.598
      ],
      "k": 74,
-     "n": 141,
-     "rate": 0.525
+     "n": 143,
+     "rate": 0.517
     },
     "filled": 74,
     "five_min_expectancy_r": 0.329,
@@ -117,7 +117,7 @@
     "hold_t2_profit_factor": 1.94,
     "hold_t2_total_r": 51.21,
     "median_minutes_to_t1": 24,
-    "setups": 295,
+    "setups": 303,
     "stop_rate": {
      "ci95": [
       0.363,
@@ -138,14 +138,14 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.422,
-      0.535
+      0.416,
+      0.528
      ],
-     "k": 141,
-     "n": 295,
-     "rate": 0.478
+     "k": 143,
+     "n": 303,
+     "rate": 0.472
     },
-    "triggered": 141,
+    "triggered": 143,
     "win_rate_t1_before_stop": {
      "ci95": [
       0.363,
@@ -240,12 +240,12 @@
     "avg_mfe_r": 1.55,
     "bias_hit_rate": {
      "ci95": [
-      0.38,
-      0.523
+      0.387,
+      0.529
      ],
-     "k": 82,
-     "n": 182,
-     "rate": 0.451
+     "k": 85,
+     "n": 186,
+     "rate": 0.457
     },
     "card_expectancy_r": 0.394,
     "card_option_trades": 81,
@@ -254,12 +254,12 @@
     "card_total_r": 38.6,
     "fill_rate_of_triggered": {
      "ci95": [
-      0.469,
-      0.612
+      0.463,
+      0.606
      ],
      "k": 98,
-     "n": 181,
-     "rate": 0.541
+     "n": 183,
+     "rate": 0.536
     },
     "filled": 98,
     "five_min_expectancy_r": 0.368,
@@ -273,7 +273,7 @@
     "hold_t2_profit_factor": 1.95,
     "hold_t2_total_r": 68.58,
     "median_minutes_to_t1": 23.0,
-    "setups": 367,
+    "setups": 375,
     "stop_rate": {
      "ci95": [
       0.364,
@@ -294,14 +294,14 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.442,
-      0.544
+      0.438,
+      0.538
      ],
-     "k": 181,
-     "n": 367,
-     "rate": 0.493
+     "k": 183,
+     "n": 375,
+     "rate": 0.488
     },
-    "triggered": 181,
+    "triggered": 183,
     "win_rate_t1_before_stop": {
      "ci95": [
       0.393,
@@ -319,12 +319,12 @@
     "avg_mfe_r": 1.55,
     "bias_hit_rate": {
      "ci95": [
-      0.374,
-      0.522
+      0.382,
+      0.528
      ],
-     "k": 76,
-     "n": 170,
-     "rate": 0.447
+     "k": 79,
+     "n": 174,
+     "rate": 0.454
     },
     "card_expectancy_r": 0.359,
     "card_option_trades": 81,
@@ -333,12 +333,12 @@
     "card_total_r": 32.34,
     "fill_rate_of_triggered": {
      "ci95": [
-      0.463,
-      0.613
+      0.457,
+      0.606
      ],
      "k": 90,
-     "n": 167,
-     "rate": 0.539
+     "n": 169,
+     "rate": 0.533
     },
     "filled": 90,
     "five_min_expectancy_r": 0.307,
@@ -352,7 +352,7 @@
     "hold_t2_profit_factor": 1.94,
     "hold_t2_total_r": 62.97,
     "median_minutes_to_t1": 32,
-    "setups": 343,
+    "setups": 351,
     "stop_rate": {
      "ci95": [
       0.367,
@@ -373,14 +373,14 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.434,
-      0.54
+      0.43,
+      0.534
      ],
-     "k": 167,
-     "n": 343,
-     "rate": 0.487
+     "k": 169,
+     "n": 351,
+     "rate": 0.481
     },
-    "triggered": 167,
+    "triggered": 169,
     "win_rate_t1_before_stop": {
      "ci95": [
       0.378,
@@ -475,12 +475,12 @@
     "avg_mfe_r": 1.41,
     "bias_hit_rate": {
      "ci95": [
-      0.324,
-      0.53
+      0.333,
+      0.536
      ],
-     "k": 36,
-     "n": 85,
-     "rate": 0.424
+     "k": 38,
+     "n": 88,
+     "rate": 0.432
     },
     "card_expectancy_r": 0.044,
     "card_option_trades": 41,
@@ -489,12 +489,12 @@
     "card_total_r": 2.18,
     "fill_rate_of_triggered": {
      "ci95": [
-      0.437,
-      0.637
+      0.426,
+      0.625
      ],
      "k": 49,
-     "n": 91,
-     "rate": 0.538
+     "n": 93,
+     "rate": 0.527
     },
     "filled": 49,
     "five_min_expectancy_r": 0.243,
@@ -508,7 +508,7 @@
     "hold_t2_profit_factor": 1.82,
     "hold_t2_total_r": 32.06,
     "median_minutes_to_t1": 20,
-    "setups": 170,
+    "setups": 176,
     "stop_rate": {
      "ci95": [
       0.413,
@@ -529,14 +529,14 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.46,
-      0.609
+      0.455,
+      0.601
      ],
-     "k": 91,
-     "n": 170,
-     "rate": 0.535
+     "k": 93,
+     "n": 176,
+     "rate": 0.528
     },
-    "triggered": 91,
+    "triggered": 93,
     "win_rate_t1_before_stop": {
      "ci95": [
       0.264,
@@ -629,12 +629,12 @@
     "avg_mfe_r": 1.69,
     "bias_hit_rate": {
      "ci95": [
-      0.378,
-      0.573
+      0.383,
+      0.577
      ],
-     "k": 46,
-     "n": 97,
-     "rate": 0.474
+     "k": 47,
+     "n": 98,
+     "rate": 0.48
     },
     "card_expectancy_r": 0.743,
     "card_option_trades": 40,
@@ -662,7 +662,7 @@
     "hold_t2_profit_factor": 2.11,
     "hold_t2_total_r": 36.52,
     "median_minutes_to_t1": 28,
-    "setups": 194,
+    "setups": 196,
     "stop_rate": {
      "ci95": [
       0.247,
@@ -683,12 +683,12 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.395,
-      0.534
+      0.391,
+      0.529
      ],
      "k": 90,
-     "n": 194,
-     "rate": 0.464
+     "n": 196,
+     "rate": 0.459
     },
     "triggered": 90,
     "win_rate_t1_before_stop": {
@@ -708,12 +708,12 @@
     "avg_mfe_r": 1.55,
     "bias_hit_rate": {
      "ci95": [
-      0.38,
-      0.523
+      0.387,
+      0.529
      ],
-     "k": 82,
-     "n": 182,
-     "rate": 0.451
+     "k": 85,
+     "n": 186,
+     "rate": 0.457
     },
     "card_expectancy_r": 0.394,
     "card_option_trades": 81,
@@ -722,12 +722,12 @@
     "card_total_r": 38.6,
     "fill_rate_of_triggered": {
      "ci95": [
-      0.469,
-      0.612
+      0.463,
+      0.606
      ],
      "k": 98,
-     "n": 181,
-     "rate": 0.541
+     "n": 183,
+     "rate": 0.536
     },
     "filled": 98,
     "five_min_expectancy_r": 0.368,
@@ -741,7 +741,7 @@
     "hold_t2_profit_factor": 1.95,
     "hold_t2_total_r": 68.58,
     "median_minutes_to_t1": 23.0,
-    "setups": 367,
+    "setups": 375,
     "stop_rate": {
      "ci95": [
       0.364,
@@ -762,14 +762,14 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.442,
-      0.544
+      0.438,
+      0.538
      ],
-     "k": 181,
-     "n": 367,
-     "rate": 0.493
+     "k": 183,
+     "n": 375,
+     "rate": 0.488
     },
-    "triggered": 181,
+    "triggered": 183,
     "win_rate_t1_before_stop": {
      "ci95": [
       0.393,
@@ -787,12 +787,12 @@
     "avg_mfe_r": 1.46,
     "bias_hit_rate": {
      "ci95": [
-      0.291,
-      0.491
+      0.305,
+      0.503
      ],
-     "k": 34,
-     "n": 88,
-     "rate": 0.386
+     "k": 36,
+     "n": 90,
+     "rate": 0.4
     },
     "card_expectancy_r": 0.179,
     "card_option_trades": 31,
@@ -801,12 +801,12 @@
     "card_total_r": 6.63,
     "fill_rate_of_triggered": {
      "ci95": [
-      0.327,
-      0.53
+      0.319,
+      0.52
      ],
      "k": 37,
-     "n": 87,
-     "rate": 0.425
+     "n": 89,
+     "rate": 0.416
     },
     "filled": 37,
     "five_min_expectancy_r": 0.179,
@@ -820,7 +820,7 @@
     "hold_t2_profit_factor": 1.96,
     "hold_t2_total_r": 27.69,
     "median_minutes_to_t1": 38.0,
-    "setups": 88,
+    "setups": 90,
     "stop_rate": {
      "ci95": [
       0.384,
@@ -841,14 +841,14 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.938,
+      0.94,
       0.998
      ],
-     "k": 87,
-     "n": 88,
+     "k": 89,
+     "n": 90,
      "rate": 0.989
     },
-    "triggered": 87,
+    "triggered": 89,
     "win_rate_t1_before_stop": {
      "ci95": [
       0.287,
@@ -864,12 +864,12 @@
     "avg_mfe_r": 1.28,
     "bias_hit_rate": {
      "ci95": [
-      0.291,
-      0.491
+      0.305,
+      0.503
      ],
-     "k": 34,
-     "n": 88,
-     "rate": 0.386
+     "k": 36,
+     "n": 90,
+     "rate": 0.4
     },
     "card_expectancy_r": -0.108,
     "card_option_trades": 4,
@@ -897,7 +897,7 @@
     "hold_t2_profit_factor": 0.43,
     "hold_t2_total_r": -1.47,
     "median_minutes_to_t1": 32,
-    "setups": 88,
+    "setups": 90,
     "stop_rate": {
      "ci95": [
       0.15,
@@ -918,12 +918,12 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.047,
-      0.169
+      0.046,
+      0.166
      ],
      "k": 8,
-     "n": 88,
-     "rate": 0.091
+     "n": 90,
+     "rate": 0.089
     },
     "triggered": 8,
     "win_rate_t1_before_stop": {
@@ -941,12 +941,12 @@
     "avg_mfe_r": 1.63,
     "bias_hit_rate": {
      "ci95": [
-      0.411,
-      0.609
+      0.412,
+      0.608
      ],
-     "k": 48,
-     "n": 94,
-     "rate": 0.511
+     "k": 49,
+     "n": 96,
+     "rate": 0.51
     },
     "card_expectancy_r": 0.568,
     "card_option_trades": 46,
@@ -974,7 +974,7 @@
     "hold_t2_profit_factor": 2.04,
     "hold_t2_total_r": 42.36,
     "median_minutes_to_t1": 16,
-    "setups": 191,
+    "setups": 195,
     "stop_rate": {
      "ci95": [
       0.286,
@@ -995,12 +995,12 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.381,
-      0.521
+      0.373,
+      0.511
      ],
      "k": 86,
-     "n": 191,
-     "rate": 0.45
+     "n": 195,
+     "rate": 0.441
     },
     "triggered": 86,
     "win_rate_t1_before_stop": {
@@ -1020,12 +1020,12 @@
     "avg_mfe_r": 1.98,
     "bias_hit_rate": {
      "ci95": [
-      0.32,
-      0.576
+      0.334,
+      0.584
      ],
-     "k": 24,
-     "n": 54,
-     "rate": 0.444
+     "k": 26,
+     "n": 57,
+     "rate": 0.456
     },
     "card_expectancy_r": 1.239,
     "card_option_trades": 7,
@@ -1053,7 +1053,7 @@
     "hold_t2_profit_factor": 3.71,
     "hold_t2_total_r": 14.33,
     "median_minutes_to_t1": 24,
-    "setups": 57,
+    "setups": 60,
     "stop_rate": {
      "ci95": [
       0.063,
@@ -1074,12 +1074,12 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.138,
-      0.352
+      0.131,
+      0.336
      ],
      "k": 13,
-     "n": 57,
-     "rate": 0.228
+     "n": 60,
+     "rate": 0.217
     },
     "triggered": 13,
     "win_rate_t1_before_stop": {
@@ -1097,12 +1097,12 @@
     "avg_mfe_r": 1.49,
     "bias_hit_rate": {
      "ci95": [
-      0.373,
-      0.517
+      0.38,
+      0.523
      ],
-     "k": 79,
-     "n": 178,
-     "rate": 0.444
+     "k": 82,
+     "n": 182,
+     "rate": 0.451
     },
     "card_expectancy_r": 0.27,
     "card_option_trades": 72,
@@ -1111,12 +1111,12 @@
     "card_total_r": 23.45,
     "fill_rate_of_triggered": {
      "ci95": [
-      0.451,
-      0.602
+      0.446,
+      0.595
      ],
      "k": 87,
-     "n": 165,
-     "rate": 0.527
+     "n": 167,
+     "rate": 0.521
     },
     "filled": 87,
     "five_min_expectancy_r": 0.244,
@@ -1130,7 +1130,7 @@
     "hold_t2_profit_factor": 1.65,
     "hold_t2_total_r": 43.35,
     "median_minutes_to_t1": 32,
-    "setups": 291,
+    "setups": 296,
     "stop_rate": {
      "ci95": [
       0.392,
@@ -1151,14 +1151,14 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.51,
-      0.623
+      0.507,
+      0.619
      ],
-     "k": 165,
-     "n": 291,
-     "rate": 0.567
+     "k": 167,
+     "n": 296,
+     "rate": 0.564
     },
-    "triggered": 165,
+    "triggered": 167,
     "win_rate_t1_before_stop": {
      "ci95": [
       0.348,
@@ -1253,12 +1253,12 @@
     "avg_mfe_r": 1.53,
     "bias_hit_rate": {
      "ci95": [
-      0.66,
-      0.898
+      0.674,
+      0.903
      ],
-     "k": 33,
-     "n": 41,
-     "rate": 0.805
+     "k": 35,
+     "n": 43,
+     "rate": 0.814
     },
     "card_expectancy_r": 0.212,
     "card_option_trades": 16,
@@ -1267,12 +1267,12 @@
     "card_total_r": 3.81,
     "fill_rate_of_triggered": {
      "ci95": [
-      0.27,
-      0.545
+      0.258,
+      0.526
      ],
      "k": 18,
-     "n": 45,
-     "rate": 0.4
+     "n": 47,
+     "rate": 0.383
     },
     "filled": 18,
     "five_min_expectancy_r": 0.345,
@@ -1286,7 +1286,7 @@
     "hold_t2_profit_factor": 2.95,
     "hold_t2_total_r": 24.07,
     "median_minutes_to_t1": 69.0,
-    "setups": 82,
+    "setups": 86,
     "stop_rate": {
      "ci95": [
       0.29,
@@ -1307,14 +1307,14 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.441,
-      0.652
+      0.442,
+      0.647
      ],
-     "k": 45,
-     "n": 82,
-     "rate": 0.549
+     "k": 47,
+     "n": 86,
+     "rate": 0.547
     },
-    "triggered": 45,
+    "triggered": 47,
     "win_rate_t1_before_stop": {
      "ci95": [
       0.246,
@@ -1407,11 +1407,11 @@
     "avg_mfe_r": 1.61,
     "bias_hit_rate": {
      "ci95": [
-      0.399,
-      0.601
+      0.4,
+      0.6
      ],
-     "k": 45,
-     "n": 90,
+     "k": 46,
+     "n": 92,
      "rate": 0.5
     },
     "card_expectancy_r": 0.489,
@@ -1440,7 +1440,7 @@
     "hold_t2_profit_factor": 1.87,
     "hold_t2_total_r": 34.12,
     "median_minutes_to_t1": 18.0,
-    "setups": 183,
+    "setups": 187,
     "stop_rate": {
      "ci95": [
       0.303,
@@ -1461,12 +1461,12 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.378,
-      0.52
+      0.369,
+      0.51
      ],
      "k": 82,
-     "n": 183,
-     "rate": 0.448
+     "n": 187,
+     "rate": 0.439
     },
     "triggered": 82,
     "win_rate_t1_before_stop": {
@@ -1640,12 +1640,12 @@
     "avg_mfe_r": 1.31,
     "bias_hit_rate": {
      "ci95": [
-      0.274,
-      0.608
+      0.292,
+      0.622
      ],
-     "k": 13,
-     "n": 30,
-     "rate": 0.433
+     "k": 14,
+     "n": 31,
+     "rate": 0.452
     },
     "card_expectancy_r": -0.179,
     "card_option_trades": 8,
@@ -1673,7 +1673,7 @@
     "hold_t2_profit_factor": 0.87,
     "hold_t2_total_r": -1.1,
     "median_minutes_to_t1": 16,
-    "setups": 30,
+    "setups": 31,
     "stop_rate": {
      "ci95": [
       0.354,
@@ -1694,12 +1694,12 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.332,
-      0.668
+      0.32,
+      0.652
      ],
      "k": 15,
-     "n": 30,
-     "rate": 0.5
+     "n": 31,
+     "rate": 0.484
     },
     "triggered": 15,
     "win_rate_t1_before_stop": {
@@ -1717,12 +1717,12 @@
     "avg_mfe_r": 1.28,
     "bias_hit_rate": {
      "ci95": [
-      0.203,
-      0.614
+      0.231,
+      0.637
      ],
-     "k": 7,
-     "n": 18,
-     "rate": 0.389
+     "k": 8,
+     "n": 19,
+     "rate": 0.421
     },
     "card_expectancy_r": 0.223,
     "card_option_trades": 5,
@@ -1731,12 +1731,12 @@
     "card_total_r": 1.34,
     "fill_rate_of_triggered": {
      "ci95": [
-      0.409,
-      0.929
+      0.354,
+      0.879
      ],
      "k": 6,
-     "n": 8,
-     "rate": 0.75
+     "n": 9,
+     "rate": 0.667
     },
     "filled": 6,
     "five_min_expectancy_r": 0.437,
@@ -1750,7 +1750,7 @@
     "hold_t2_profit_factor": 0.09,
     "hold_t2_total_r": -4.89,
     "median_minutes_to_t1": 10.0,
-    "setups": 19,
+    "setups": 20,
     "stop_rate": {
      "ci95": [
       0.097,
@@ -1771,14 +1771,14 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.231,
-      0.637
+      0.258,
+      0.658
      ],
-     "k": 8,
-     "n": 19,
-     "rate": 0.421
+     "k": 9,
+     "n": 20,
+     "rate": 0.45
     },
-    "triggered": 8,
+    "triggered": 9,
     "win_rate_t1_before_stop": {
      "ci95": [
       0.097,
@@ -1871,12 +1871,12 @@
     "avg_mfe_r": 1.58,
     "bias_hit_rate": {
      "ci95": [
-      0.307,
-      0.497
+      0.313,
+      0.503
      ],
-     "k": 39,
-     "n": 98,
-     "rate": 0.398
+     "k": 40,
+     "n": 99,
+     "rate": 0.404
     },
     "card_expectancy_r": 0.445,
     "card_option_trades": 23,
@@ -1885,12 +1885,12 @@
     "card_total_r": 11.58,
     "fill_rate_of_triggered": {
      "ci95": [
-      0.377,
-      0.641
+      0.369,
+      0.631
      ],
      "k": 26,
-     "n": 51,
-     "rate": 0.51
+     "n": 52,
+     "rate": 0.5
     },
     "filled": 26,
     "five_min_expectancy_r": 0.332,
@@ -1904,7 +1904,7 @@
     "hold_t2_profit_factor": 2.09,
     "hold_t2_total_r": 20.58,
     "median_minutes_to_t1": 35.0,
-    "setups": 98,
+    "setups": 99,
     "stop_rate": {
      "ci95": [
       0.288,
@@ -1925,14 +1925,14 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.423,
-      0.617
+      0.428,
+      0.621
      ],
-     "k": 51,
-     "n": 98,
-     "rate": 0.52
+     "k": 52,
+     "n": 99,
+     "rate": 0.525
     },
-    "triggered": 51,
+    "triggered": 52,
     "win_rate_t1_before_stop": {
      "ci95": [
       0.355,
@@ -1948,12 +1948,12 @@
     "avg_mfe_r": 1.76,
     "bias_hit_rate": {
      "ci95": [
-      0.282,
-      0.47
+      0.288,
+      0.476
      ],
-     "k": 36,
-     "n": 97,
-     "rate": 0.371
+     "k": 37,
+     "n": 98,
+     "rate": 0.378
     },
     "card_expectancy_r": 1.06,
     "card_option_trades": 21,
@@ -1981,7 +1981,7 @@
     "hold_t2_profit_factor": 5.66,
     "hold_t2_total_r": 47.22,
     "median_minutes_to_t1": 45.0,
-    "setups": 97,
+    "setups": 98,
     "stop_rate": {
      "ci95": [
       0.12,
@@ -2002,12 +2002,12 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.417,
-      0.612
+      0.413,
+      0.607
      ],
      "k": 50,
-     "n": 97,
-     "rate": 0.515
+     "n": 98,
+     "rate": 0.51
     },
     "triggered": 50,
     "win_rate_t1_before_stop": {
@@ -2333,12 +2333,12 @@
     "avg_mfe_r": 1.53,
     "bias_hit_rate": {
      "ci95": [
-      0.33,
-      0.708
+      0.314,
+      0.686
      ],
      "k": 12,
-     "n": 23,
-     "rate": 0.522
+     "n": 24,
+     "rate": 0.5
     },
     "card_expectancy_r": 0.221,
     "card_option_trades": 6,
@@ -2366,7 +2366,7 @@
     "hold_t2_profit_factor": 1.84,
     "hold_t2_total_r": 3.74,
     "median_minutes_to_t1": 10,
-    "setups": 24,
+    "setups": 25,
     "stop_rate": {
      "ci95": [
       0.25,
@@ -2387,12 +2387,12 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.279,
-      0.649
+      0.267,
+      0.629
      ],
      "k": 11,
-     "n": 24,
-     "rate": 0.458
+     "n": 25,
+     "rate": 0.44
     },
     "triggered": 11,
     "win_rate_t1_before_stop": {
@@ -2410,11 +2410,11 @@
     "avg_mfe_r": 1.48,
     "bias_hit_rate": {
      "ci95": [
-      0.342,
+      0.438,
       1.0
      ],
-     "k": 2,
-     "n": 2,
+     "k": 3,
+     "n": 3,
      "rate": 1.0
     },
     "card_expectancy_r": 1.34,
@@ -2443,7 +2443,7 @@
     "hold_t2_profit_factor": null,
     "hold_t2_total_r": 3.88,
     "median_minutes_to_t1": 68,
-    "setups": 2,
+    "setups": 3,
     "stop_rate": {
      "ci95": [
       0.0,
@@ -2464,12 +2464,12 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.342,
-      1.0
+      0.208,
+      0.939
      ],
      "k": 2,
-     "n": 2,
-     "rate": 1.0
+     "n": 3,
+     "rate": 0.667
     },
     "triggered": 2,
     "win_rate_t1_before_stop": {
@@ -2487,12 +2487,12 @@
     "avg_mfe_r": 0.99,
     "bias_hit_rate": {
      "ci95": [
-      0.082,
-      0.641
+      0.121,
+      0.646
      ],
-     "k": 2,
-     "n": 7,
-     "rate": 0.286
+     "k": 3,
+     "n": 9,
+     "rate": 0.333
     },
     "card_expectancy_r": -1.655,
     "card_option_trades": 2,
@@ -2520,7 +2520,7 @@
     "hold_t2_profit_factor": 0.0,
     "hold_t2_total_r": -3.31,
     "median_minutes_to_t1": null,
-    "setups": 7,
+    "setups": 9,
     "stop_rate": {
      "ci95": [
       0.342,
@@ -2541,12 +2541,12 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.158,
-      0.75
+      0.121,
+      0.646
      ],
      "k": 3,
-     "n": 7,
-     "rate": 0.429
+     "n": 9,
+     "rate": 0.333
     },
     "triggered": 3,
     "win_rate_t1_before_stop": {
@@ -2566,12 +2566,12 @@
     "avg_mfe_r": 1.66,
     "bias_hit_rate": {
      "ci95": [
-      0.381,
-      0.586
+      0.388,
+      0.59
      ],
-     "k": 42,
-     "n": 87,
-     "rate": 0.483
+     "k": 44,
+     "n": 90,
+     "rate": 0.489
     },
     "card_expectancy_r": 0.623,
     "card_option_trades": 47,
@@ -2580,12 +2580,12 @@
     "card_total_r": 35.5,
     "fill_rate_of_triggered": {
      "ci95": [
-      0.623,
-      0.817
+      0.614,
+      0.808
      ],
      "k": 57,
-     "n": 78,
-     "rate": 0.731
+     "n": 79,
+     "rate": 0.722
     },
     "filled": 57,
     "five_min_expectancy_r": 0.518,
@@ -2599,7 +2599,7 @@
     "hold_t2_profit_factor": 2.19,
     "hold_t2_total_r": 47.49,
     "median_minutes_to_t1": 18.0,
-    "setups": 177,
+    "setups": 183,
     "stop_rate": {
      "ci95": [
       0.271,
@@ -2620,14 +2620,14 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.37,
-      0.514
+      0.362,
+      0.504
      ],
-     "k": 78,
-     "n": 177,
-     "rate": 0.441
+     "k": 79,
+     "n": 183,
+     "rate": 0.432
     },
-    "triggered": 78,
+    "triggered": 79,
     "win_rate_t1_before_stop": {
      "ci95": [
       0.433,
@@ -2643,12 +2643,12 @@
     "avg_mfe_r": 1.62,
     "bias_hit_rate": {
      "ci95": [
-      0.686,
-      0.9
+      0.692,
+      0.902
      ],
-     "k": 40,
-     "n": 49,
-     "rate": 0.816
+     "k": 41,
+     "n": 50,
+     "rate": 0.82
     },
     "card_expectancy_r": 0.315,
     "card_option_trades": 16,
@@ -2657,12 +2657,12 @@
     "card_total_r": 5.98,
     "fill_rate_of_triggered": {
      "ci95": [
-      0.243,
-      0.493
+      0.238,
+      0.485
      ],
      "k": 19,
-     "n": 53,
-     "rate": 0.358
+     "n": 54,
+     "rate": 0.352
     },
     "filled": 19,
     "five_min_expectancy_r": 0.436,
@@ -2676,7 +2676,7 @@
     "hold_t2_profit_factor": 3.18,
     "hold_t2_total_r": 26.61,
     "median_minutes_to_t1": 38,
-    "setups": 98,
+    "setups": 100,
     "stop_rate": {
      "ci95": [
       0.273,
@@ -2697,14 +2697,14 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.442,
-      0.636
+      0.443,
+      0.634
      ],
-     "k": 53,
-     "n": 98,
-     "rate": 0.541
+     "k": 54,
+     "n": 100,
+     "rate": 0.54
     },
-    "triggered": 53,
+    "triggered": 54,
     "win_rate_t1_before_stop": {
      "ci95": [
       0.273,
@@ -2799,12 +2799,12 @@
     "avg_mfe_r": 1.59,
     "bias_hit_rate": {
      "ci95": [
-      0.381,
-      0.659
+      0.392,
+      0.667
      ],
-     "k": 24,
-     "n": 46,
-     "rate": 0.522
+     "k": 25,
+     "n": 47,
+     "rate": 0.532
     },
     "card_expectancy_r": 0.546,
     "card_option_trades": 18,
@@ -2813,12 +2813,12 @@
     "card_total_r": 13.1,
     "fill_rate_of_triggered": {
      "ci95": [
-      0.372,
-      0.647
+      0.364,
+      0.636
      ],
      "k": 24,
-     "n": 47,
-     "rate": 0.511
+     "n": 48,
+     "rate": 0.5
     },
     "filled": 24,
     "five_min_expectancy_r": 0.606,
@@ -2832,7 +2832,7 @@
     "hold_t2_profit_factor": 2.3,
     "hold_t2_total_r": 19.21,
     "median_minutes_to_t1": 36,
-    "setups": 92,
+    "setups": 94,
     "stop_rate": {
      "ci95": [
       0.279,
@@ -2853,14 +2853,14 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.41,
-      0.611
+      0.411,
+      0.609
      ],
-     "k": 47,
-     "n": 92,
+     "k": 48,
+     "n": 94,
      "rate": 0.511
     },
-    "triggered": 47,
+    "triggered": 48,
     "win_rate_t1_before_stop": {
      "ci95": [
       0.351,
@@ -2876,12 +2876,12 @@
     "avg_mfe_r": 1.86,
     "bias_hit_rate": {
      "ci95": [
-      0.322,
-      0.598
+      0.314,
+      0.588
      ],
      "k": 21,
-     "n": 46,
-     "rate": 0.457
+     "n": 47,
+     "rate": 0.447
     },
     "card_expectancy_r": 1.034,
     "card_option_trades": 17,
@@ -2909,7 +2909,7 @@
     "hold_t2_profit_factor": 3.45,
     "hold_t2_total_r": 26.73,
     "median_minutes_to_t1": 16.0,
-    "setups": 92,
+    "setups": 94,
     "stop_rate": {
      "ci95": [
       0.145,
@@ -2930,12 +2930,12 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.379,
-      0.579
+      0.37,
+      0.568
      ],
      "k": 44,
-     "n": 92,
-     "rate": 0.478
+     "n": 94,
+     "rate": 0.468
     },
     "triggered": 44,
     "win_rate_t1_before_stop": {
@@ -2953,12 +2953,12 @@
     "avg_mfe_r": 1.27,
     "bias_hit_rate": {
      "ci95": [
-      0.251,
-      0.524
+      0.264,
+      0.535
      ],
-     "k": 17,
-     "n": 45,
-     "rate": 0.378
+     "k": 18,
+     "n": 46,
+     "rate": 0.391
     },
     "card_expectancy_r": -0.258,
     "card_option_trades": 25,
@@ -2986,7 +2986,7 @@
     "hold_t2_profit_factor": 1.13,
     "hold_t2_total_r": 3.54,
     "median_minutes_to_t1": 12.0,
-    "setups": 92,
+    "setups": 94,
     "stop_rate": {
      "ci95": [
       0.44,
@@ -3007,12 +3007,12 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.421,
-      0.621
+      0.411,
+      0.609
      ],
      "k": 48,
-     "n": 92,
-     "rate": 0.522
+     "n": 94,
+     "rate": 0.511
     },
     "triggered": 48,
     "win_rate_t1_before_stop": {
@@ -3030,12 +3030,12 @@
     "avg_mfe_r": 1.59,
     "bias_hit_rate": {
      "ci95": [
-      0.309,
-      0.588
+      0.322,
+      0.598
      ],
-     "k": 20,
-     "n": 45,
-     "rate": 0.444
+     "k": 21,
+     "n": 46,
+     "rate": 0.457
     },
     "card_expectancy_r": 0.493,
     "card_option_trades": 21,
@@ -3044,12 +3044,12 @@
     "card_total_r": 12.32,
     "fill_rate_of_triggered": {
      "ci95": [
-      0.445,
-      0.73
+      0.433,
+      0.716
      ],
      "k": 25,
-     "n": 42,
-     "rate": 0.595
+     "n": 43,
+     "rate": 0.581
     },
     "filled": 25,
     "five_min_expectancy_r": 0.25,
@@ -3063,7 +3063,7 @@
     "hold_t2_profit_factor": 1.98,
     "hold_t2_total_r": 19.1,
     "median_minutes_to_t1": 20,
-    "setups": 91,
+    "setups": 93,
     "stop_rate": {
      "ci95": [
       0.234,
@@ -3084,14 +3084,14 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.363,
+      0.365,
       0.563
      ],
-     "k": 42,
-     "n": 91,
+     "k": 43,
+     "n": 93,
      "rate": 0.462
     },
-    "triggered": 42,
+    "triggered": 43,
     "win_rate_t1_before_stop": {
      "ci95": [
       0.335,
@@ -3109,12 +3109,12 @@
     "avg_mfe_r": 1.55,
     "bias_hit_rate": {
      "ci95": [
-      0.38,
-      0.523
+      0.387,
+      0.529
      ],
-     "k": 82,
-     "n": 182,
-     "rate": 0.451
+     "k": 85,
+     "n": 186,
+     "rate": 0.457
     },
     "card_expectancy_r": 0.303,
     "card_option_trades": 45,
@@ -3123,12 +3123,12 @@
     "card_total_r": 16.68,
     "fill_rate_of_triggered": {
      "ci95": [
-      0.463,
-      0.655
+      0.452,
+      0.644
      ],
      "k": 55,
-     "n": 98,
-     "rate": 0.561
+     "n": 100,
+     "rate": 0.55
     },
     "filled": 55,
     "five_min_expectancy_r": 0.394,
@@ -3142,7 +3142,7 @@
     "hold_t2_profit_factor": 1.88,
     "hold_t2_total_r": 36.11,
     "median_minutes_to_t1": 25.0,
-    "setups": 184,
+    "setups": 188,
     "stop_rate": {
      "ci95": [
       0.364,
@@ -3164,13 +3164,13 @@
     "trigger_rate": {
      "ci95": [
       0.461,
-      0.603
+      0.602
      ],
-     "k": 98,
-     "n": 184,
-     "rate": 0.533
+     "k": 100,
+     "n": 188,
+     "rate": 0.532
     },
-    "triggered": 98,
+    "triggered": 100,
     "win_rate_t1_before_stop": {
      "ci95": [
       0.347,
@@ -3186,12 +3186,12 @@
     "avg_mfe_r": 1.56,
     "bias_hit_rate": {
      "ci95": [
-      0.38,
-      0.523
+      0.387,
+      0.529
      ],
-     "k": 82,
-     "n": 182,
-     "rate": 0.451
+     "k": 85,
+     "n": 186,
+     "rate": 0.457
     },
     "card_expectancy_r": 0.51,
     "card_option_trades": 36,
@@ -3219,7 +3219,7 @@
     "hold_t2_profit_factor": 2.05,
     "hold_t2_total_r": 32.47,
     "median_minutes_to_t1": 22.0,
-    "setups": 183,
+    "setups": 187,
     "stop_rate": {
      "ci95": [
       0.284,
@@ -3240,12 +3240,12 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.383,
-      0.526
+      0.374,
+      0.515
      ],
      "k": 83,
-     "n": 183,
-     "rate": 0.454
+     "n": 187,
+     "rate": 0.444
     },
     "triggered": 83,
     "win_rate_t1_before_stop": {
@@ -3342,12 +3342,12 @@
     "avg_mfe_r": 1.74,
     "bias_hit_rate": {
      "ci95": [
-      0.397,
-      0.892
+      0.354,
+      0.848
      ],
      "k": 7,
-     "n": 10,
-     "rate": 0.7
+     "n": 11,
+     "rate": 0.636
     },
     "card_expectancy_r": 0.315,
     "card_option_trades": 6,
@@ -3375,7 +3375,7 @@
     "hold_t2_profit_factor": 1.19,
     "hold_t2_total_r": 1.01,
     "median_minutes_to_t1": 52,
-    "setups": 20,
+    "setups": 22,
     "stop_rate": {
      "ci95": [
       0.188,
@@ -3396,12 +3396,12 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.299,
-      0.701
+      0.269,
+      0.653
      ],
      "k": 10,
-     "n": 20,
-     "rate": 0.5
+     "n": 22,
+     "rate": 0.455
     },
     "triggered": 10,
     "win_rate_t1_before_stop": {
@@ -3573,12 +3573,12 @@
     "avg_mfe_r": 1.47,
     "bias_hit_rate": {
      "ci95": [
-      0.121,
-      0.646
+      0.168,
+      0.687
      ],
-     "k": 3,
-     "n": 9,
-     "rate": 0.333
+     "k": 4,
+     "n": 10,
+     "rate": 0.4
     },
     "card_expectancy_r": -0.05,
     "card_option_trades": 2,
@@ -3587,12 +3587,12 @@
     "card_total_r": -0.15,
     "fill_rate_of_triggered": {
      "ci95": [
-      0.121,
-      0.646
+      0.108,
+      0.603
      ],
      "k": 3,
-     "n": 9,
-     "rate": 0.333
+     "n": 10,
+     "rate": 0.3
     },
     "filled": 3,
     "five_min_expectancy_r": 0.3,
@@ -3606,7 +3606,7 @@
     "hold_t2_profit_factor": 3.18,
     "hold_t2_total_r": 4.68,
     "median_minutes_to_t1": 10,
-    "setups": 18,
+    "setups": 20,
     "stop_rate": {
      "ci95": [
       0.208,
@@ -3627,14 +3627,14 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.29,
-      0.71
+      0.299,
+      0.701
      ],
-     "k": 9,
-     "n": 18,
+     "k": 10,
+     "n": 20,
      "rate": 0.5
     },
-    "triggered": 9,
+    "triggered": 10,
     "win_rate_t1_before_stop": {
      "ci95": [
       0.061,
@@ -3804,12 +3804,12 @@
     "avg_mfe_r": 1.27,
     "bias_hit_rate": {
      "ci95": [
-      0.164,
-      0.527
+      0.188,
+      0.551
      ],
-     "k": 7,
-     "n": 22,
-     "rate": 0.318
+     "k": 8,
+     "n": 23,
+     "rate": 0.348
     },
     "card_expectancy_r": 0.502,
     "card_option_trades": 9,
@@ -3837,7 +3837,7 @@
     "hold_t2_profit_factor": 0.88,
     "hold_t2_total_r": -0.81,
     "median_minutes_to_t1": 116,
-    "setups": 44,
+    "setups": 46,
     "stop_rate": {
      "ci95": [
       0.152,
@@ -3858,12 +3858,12 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.401,
-      0.683
+      0.381,
+      0.659
      ],
      "k": 24,
-     "n": 44,
-     "rate": 0.545
+     "n": 46,
+     "rate": 0.522
     },
     "triggered": 24,
     "win_rate_t1_before_stop": {
@@ -4035,12 +4035,12 @@
     "avg_mfe_r": 1.58,
     "bias_hit_rate": {
      "ci95": [
-      0.329,
-      0.609
+      0.341,
+      0.619
      ],
-     "k": 21,
-     "n": 45,
-     "rate": 0.467
+     "k": 22,
+     "n": 46,
+     "rate": 0.478
     },
     "card_expectancy_r": 0.498,
     "card_option_trades": 19,
@@ -4049,12 +4049,12 @@
     "card_total_r": 11.46,
     "fill_rate_of_triggered": {
      "ci95": [
-      0.41,
-      0.701
+      0.399,
+      0.688
      ],
      "k": 23,
-     "n": 41,
-     "rate": 0.561
+     "n": 42,
+     "rate": 0.548
     },
     "filled": 23,
     "five_min_expectancy_r": 0.234,
@@ -4068,7 +4068,7 @@
     "hold_t2_profit_factor": 2.25,
     "hold_t2_total_r": 21.42,
     "median_minutes_to_t1": 27.0,
-    "setups": 91,
+    "setups": 93,
     "stop_rate": {
      "ci95": [
       0.222,
@@ -4089,14 +4089,14 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.352,
+      0.354,
       0.553
      ],
-     "k": 41,
-     "n": 91,
-     "rate": 0.451
+     "k": 42,
+     "n": 93,
+     "rate": 0.452
     },
-    "triggered": 41,
+    "triggered": 42,
     "win_rate_t1_before_stop": {
      "ci95": [
       0.33,
@@ -4345,12 +4345,12 @@
     "avg_mfe_r": 1.61,
     "bias_hit_rate": {
      "ci95": [
-      0.156,
-      0.454
+      0.202,
+      0.497
      ],
-     "k": 9,
-     "n": 32,
-     "rate": 0.281
+     "k": 12,
+     "n": 36,
+     "rate": 0.333
     },
     "card_expectancy_r": 0.284,
     "card_option_trades": 14,
@@ -4359,12 +4359,12 @@
     "card_total_r": 4.83,
     "fill_rate_of_triggered": {
      "ci95": [
-      0.341,
-      0.659
+      0.32,
+      0.63
      ],
      "k": 17,
-     "n": 34,
-     "rate": 0.5
+     "n": 36,
+     "rate": 0.472
     },
     "filled": 17,
     "five_min_expectancy_r": 0.251,
@@ -4378,7 +4378,7 @@
     "hold_t2_profit_factor": 3.79,
     "hold_t2_total_r": 31.21,
     "median_minutes_to_t1": 36.0,
-    "setups": 64,
+    "setups": 72,
     "stop_rate": {
      "ci95": [
       0.31,
@@ -4399,14 +4399,14 @@
     },
     "trigger_rate": {
      "ci95": [
-      0.411,
-      0.648
+      0.387,
+      0.613
      ],
-     "k": 34,
-     "n": 64,
-     "rate": 0.531
+     "k": 36,
+     "n": 72,
+     "rate": 0.5
     },
-    "triggered": 34,
+    "triggered": 36,
     "win_rate_t1_before_stop": {
      "ci95": [
       0.262,
@@ -8678,12 +8678,12 @@
   "avg_mfe_r": 1.53,
   "bias_hit_rate": {
    "ci95": [
-    0.367,
-    0.526
+    0.376,
+    0.533
    ],
-   "k": 65,
-   "n": 146,
-   "rate": 0.445
+   "k": 68,
+   "n": 150,
+   "rate": 0.453
   },
   "card_expectancy_r": 0.353,
   "card_option_trades": 73,
@@ -8692,12 +8692,12 @@
   "card_total_r": 26.13,
   "fill_rate_of_triggered": {
    "ci95": [
-    0.443,
-    0.605
+    0.436,
+    0.598
    ],
    "k": 74,
-   "n": 141,
-   "rate": 0.525
+   "n": 143,
+   "rate": 0.517
   },
   "filled": 74,
   "five_min_expectancy_r": 0.329,
@@ -8711,7 +8711,7 @@
   "hold_t2_profit_factor": 1.94,
   "hold_t2_total_r": 51.21,
   "median_minutes_to_t1": 24,
-  "setups": 295,
+  "setups": 303,
   "stop_rate": {
    "ci95": [
     0.363,
@@ -8732,14 +8732,14 @@
   },
   "trigger_rate": {
    "ci95": [
-    0.422,
-    0.535
+    0.416,
+    0.528
    ],
-   "k": 141,
-   "n": 295,
-   "rate": 0.478
+   "k": 143,
+   "n": 303,
+   "rate": 0.472
   },
-  "triggered": 141,
+  "triggered": 143,
   "win_rate_t1_before_stop": {
    "ci95": [
     0.363,
@@ -8755,12 +8755,12 @@
   "avg_mfe_r": 1.55,
   "bias_hit_rate": {
    "ci95": [
-    0.38,
-    0.523
+    0.387,
+    0.529
    ],
-   "k": 82,
-   "n": 182,
-   "rate": 0.451
+   "k": 85,
+   "n": 186,
+   "rate": 0.457
   },
   "card_expectancy_r": 0.394,
   "card_option_trades": 81,
@@ -8769,12 +8769,12 @@
   "card_total_r": 38.6,
   "fill_rate_of_triggered": {
    "ci95": [
-    0.469,
-    0.612
+    0.463,
+    0.606
    ],
    "k": 98,
-   "n": 181,
-   "rate": 0.541
+   "n": 183,
+   "rate": 0.536
   },
   "filled": 98,
   "five_min_expectancy_r": 0.368,
@@ -8788,7 +8788,7 @@
   "hold_t2_profit_factor": 1.95,
   "hold_t2_total_r": 68.58,
   "median_minutes_to_t1": 23.0,
-  "setups": 367,
+  "setups": 375,
   "stop_rate": {
    "ci95": [
     0.364,
@@ -8809,14 +8809,14 @@
   },
   "trigger_rate": {
    "ci95": [
-    0.442,
-    0.544
+    0.438,
+    0.538
    ],
-   "k": 181,
-   "n": 367,
-   "rate": 0.493
+   "k": 183,
+   "n": 375,
+   "rate": 0.488
   },
-  "triggered": 181,
+  "triggered": 183,
   "win_rate_t1_before_stop": {
    "ci95": [
     0.393,
@@ -8827,101 +8827,101 @@
    "rate": 0.49
   }
  },
- "published_sessions": 46,
+ "published_sessions": 47,
  "rebuilt_sessions": [
   "2026-03-04",
   "2026-10-16"
  ],
  "rolling_20": {
-  "avg_mae_r": -0.91,
-  "avg_mfe_r": 1.44,
+  "avg_mae_r": -0.9,
+  "avg_mfe_r": 1.5,
   "bias_hit_rate": {
    "ci95": [
-    0.417,
-    0.631
+    0.453,
+    0.666
    ],
-   "k": 42,
+   "k": 45,
    "n": 80,
-   "rate": 0.525
+   "rate": 0.562
   },
-  "card_expectancy_r": 0.217,
-  "card_option_trades": 44,
-  "card_option_usd_total": -102.0,
-  "card_profit_factor": 1.34,
-  "card_total_r": 9.55,
+  "card_expectancy_r": 0.28,
+  "card_option_trades": 41,
+  "card_option_usd_total": 38.0,
+  "card_profit_factor": 1.45,
+  "card_total_r": 11.46,
   "fill_rate_of_triggered": {
    "ci95": [
-    0.481,
-    0.699
+    0.454,
+    0.677
    ],
-   "k": 44,
-   "n": 74,
-   "rate": 0.595
+   "k": 41,
+   "n": 72,
+   "rate": 0.569
   },
-  "filled": 44,
-  "five_min_expectancy_r": 0.264,
-  "five_min_option_trades": 44,
-  "five_min_option_usd_total": -176.0,
-  "five_min_profit_factor": 1.6,
-  "five_min_total_r": 11.61,
-  "hold_t2_expectancy_r": 0.549,
-  "hold_t2_option_trades": 44,
-  "hold_t2_option_usd_total": 699.0,
-  "hold_t2_profit_factor": 1.8,
-  "hold_t2_total_r": 24.17,
+  "filled": 41,
+  "five_min_expectancy_r": 0.337,
+  "five_min_option_trades": 41,
+  "five_min_option_usd_total": -36.0,
+  "five_min_profit_factor": 1.81,
+  "five_min_total_r": 13.83,
+  "hold_t2_expectancy_r": 0.636,
+  "hold_t2_option_trades": 41,
+  "hold_t2_option_usd_total": 839.0,
+  "hold_t2_profit_factor": 1.93,
+  "hold_t2_total_r": 26.08,
   "median_minutes_to_t1": 37.0,
   "setups": 160,
   "stop_rate": {
    "ci95": [
-    0.358,
-    0.642
+    0.343,
+    0.635
    ],
-   "k": 22,
-   "n": 44,
-   "rate": 0.5
+   "k": 20,
+   "n": 41,
+   "rate": 0.488
   },
   "t2_hit_rate": {
    "ci95": [
     0.013,
-    0.151
+    0.161
    ],
    "k": 2,
-   "n": 44,
-   "rate": 0.045
+   "n": 41,
+   "rate": 0.049
   },
   "trigger_rate": {
    "ci95": [
-    0.387,
-    0.54
+    0.375,
+    0.527
    ],
-   "k": 74,
+   "k": 72,
    "n": 160,
-   "rate": 0.463
+   "rate": 0.45
   },
-  "triggered": 74,
+  "triggered": 72,
   "win_rate_t1_before_stop": {
    "ci95": [
-    0.277,
-    0.556
+    0.299,
+    0.59
    ],
    "k": 18,
-   "n": 44,
-   "rate": 0.409
+   "n": 41,
+   "rate": 0.439
   }
  },
- "sessions": 204,
+ "sessions": 205,
  "tiers": {
   "published": {
    "avg_mae_r": -0.95,
    "avg_mfe_r": 1.55,
    "bias_hit_rate": {
     "ci95": [
-     0.38,
-     0.523
+     0.387,
+     0.529
     ],
-    "k": 82,
-    "n": 182,
-    "rate": 0.451
+    "k": 85,
+    "n": 186,
+    "rate": 0.457
    },
    "card_expectancy_r": 0.394,
    "card_option_trades": 81,
@@ -8930,12 +8930,12 @@
    "card_total_r": 38.6,
    "fill_rate_of_triggered": {
     "ci95": [
-     0.469,
-     0.612
+     0.463,
+     0.606
     ],
     "k": 98,
-    "n": 181,
-    "rate": 0.541
+    "n": 183,
+    "rate": 0.536
    },
    "filled": 98,
    "five_min_expectancy_r": 0.368,
@@ -8951,9 +8951,9 @@
    "median_minutes_to_t1": 23.0,
    "sessions": [
     "2026-10-19",
-    "2026-12-23"
+    "2026-12-24"
    ],
-   "setups": 367,
+   "setups": 375,
    "stop_rate": {
     "ci95": [
      0.364,
@@ -8974,14 +8974,14 @@
    },
    "trigger_rate": {
     "ci95": [
-     0.442,
-     0.544
+     0.438,
+     0.538
     ],
-    "k": 181,
-    "n": 367,
-    "rate": 0.493
+    "k": 183,
+    "n": 375,
+    "rate": 0.488
    },
-   "triggered": 181,
+   "triggered": 183,
    "win_rate_t1_before_stop": {
     "ci95": [
      0.393,
