@@ -1,0 +1,5 @@
+{"2026-12-28-AMD-put": {"expiry":"20261228","chain":{"477.5":{"name":"AMD_477.5P","description":"AMD DEC 28 '26 477.5 Put"}}},
+ "2026-12-28-AVGO-call": {"expiry":"20261228","chain":{"402.5":{"name":"AVGO_402.5C","description":"AVGO DEC 28 '26 402.5 Call"}}},
+ "2026-12-28-AVGO-put": {"expiry":"20261228","chain":{"395":{"name":"AVGO_395P","description":"AVGO DEC 28 '26 395 Put"}}},
+ "2026-12-28-NVDA-put": {"expiry":"20261228","chain":{"139":{"name":"NVDA_139P","description":"NVDA DEC 28 '26 139 Put"}}},
+ "2026-12-28-SPY-put": {"expiry":"20261228","chain":{"738":{"name":"SPY_738P","description":"SPY DEC 28 '26 738 Put"}}}}
