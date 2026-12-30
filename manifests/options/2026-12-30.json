@@ -1,0 +1,3 @@
+{"2026-12-30-GOOGL-put": {"expiry":"20261230","chain":{"282.5":{"name":"GOOGL_282.5P","description":"GOOGL DEC 30 '26 282.5 Put"}}},
+ "2026-12-30-TSLA-put": {"expiry":"20261230","chain":{"380":{"name":"TSLA_380P","description":"TSLA DEC 30 '26 380 Put"}}},
+ "2026-12-30-PLTR-call": {"expiry":"20261231","chain":{"210":{"name":"PLTR_210C","description":"PLTR DEC 31 '26 210 Call"}}}}
