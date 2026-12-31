@@ -1,0 +1,7 @@
+{
+  "2026-12-31-PLTR-put": {"expiry": "20261231", "chain": {"210": {"name": "PLTR_210P", "description": "PLTR DEC 31 '26 210 Put"}}},
+  "2026-12-31-TSLA-call": {"expiry": "20261231", "chain": {"392.5": {"name": "TSLA_392.5C", "description": "TSLA DEC 31 '26 392.5 Call"}}},
+  "2026-12-31-TSLA-put": {"expiry": "20261231", "chain": {"382.5": {"name": "TSLA_382.5P", "description": "TSLA DEC 31 '26 382.5 Put"}}},
+  "2026-12-31-NVDA-put": {"expiry": "20261231", "chain": {"135": {"name": "NVDA_135P", "description": "NVDA DEC 31 '26 135 Put"}}},
+  "2026-12-31-SPY-put": {"expiry": "20261231", "chain": {"726": {"name": "SPY_726P", "description": "SPY DEC 31 '26 726 Put"}}}
+}
